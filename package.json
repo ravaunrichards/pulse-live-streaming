@@ -1,1 +1,17 @@
-{"name":"pulse-live-streaming-platform","version":"1.0.0","private":true,"description":"Independent live-streaming community starter inspired by live creator platforms","main":"server.js","scripts":{"start":"node server.js","test":"node --test"},"engines":{"node":">=20"}}
+{
+  "name": "pulse-live-streaming-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Independent live-streaming community starter inspired by live creator platforms",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "check:tikora-standard": "node scripts/check-tikora-functional-standard.mjs",
+    "check:release-readiness": "node scripts/check-release-readiness.mjs",
+    "pretest": "npm run check:tikora-standard"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
